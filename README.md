@@ -50,7 +50,7 @@
 - 🔑 Mỗi key chỉ dùng cho **một điện thoại** (gắn với "key thiết bị" dạng `XXXX-XXXX-XXXX-XXXX`).
 - 📅 Key có hạn **1 năm**, có thể gia hạn.
 - ♻️ Hết hạn hoặc chưa kích hoạt: app **chạy y như bản gốc**, không mất dữ liệu.
-- 💰 Giá và cách thanh toán: **liên hệ tác giả**.
+- 💰 Ủng hộ cafe: **thông qua app**.
 - 📞 Liên hệ: Zalo **Bố Mi Na** – https://zalo.me/0933848990
 
 ### Cách kích hoạt
