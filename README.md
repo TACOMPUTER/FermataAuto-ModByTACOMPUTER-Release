@@ -3,6 +3,8 @@
 > Bản mod của **TACOMPUTER-ClaudeAI**, dựa trên Fermata 2.0.2 (Andrey Pavlenko, GPLv3).
 > Dành cho xe chỉ có **núm xoay** (Mazda 3 Commander Knob) chạy qua **Android Auto**.
 
+📥 **Tải bản mới nhất:** mục **Releases** → tải file `.apk`.
+
 ---
 
 ## 1. Bạn được gì?
@@ -10,28 +12,96 @@
 | Tiện ích | Mô tả ngắn |
 |---|---|
 | 🎛️ **Điều khiển 100% bằng núm** | Nghiêng núm để nhảy nút, nhấn núm để bấm. Không cần chạm màn hình. |
-| 🎵 **Cụm Media gọn trên màn xe** | Phát/Tạm dừng, Lùi/Tới, Tắt tiếng, YouTube, Yêu thích, TV, Web, Toàn màn hình… |
+| 🎵 **Cụm Media gọn trên màn xe** | Phát/Tạm dừng, Bài trước/sau, Tắt tiếng, YouTube, Yêu thích, TV, Web, Toàn màn hình, chỉnh sáng/tối màn xe. |
 | 🗺️ **MultiNAV – dẫn đường nhiều điểm** | Nói hoặc gõ tối đa 4 điểm đến, gửi sang Vietmap Live / Google Maps / microG Maps / Waze. |
-| 🎤 **Ra lệnh bằng giọng nói** | "Dẫn đường đến …", "Không" để sửa lại, địa điểm quen (nhà, cơ quan…) nhớ sẵn. |
-| 💬 **Bong bóng bản đồ** | Bật/tắt bong bóng Vietmap Live ngay trên màn xe (Rõ / Mờ / Dời). |
-| 🌙 **Điều khiển màn hình xe** | Sáng / Tối / Tắt / Menu ngay trong cụm Media. |
-| 🤖 **Chat Claude** | Hỏi đáp bằng API key của bạn – luôn miễn phí. |
-
-> 📷 **[Chỗ để ảnh thật: màn hình xe đang chạy Fermata với cụm Media]**
-
-### Cụm Media (vẽ minh hoạ)
-
-![Cụm Media](images/cum-media.svg)
-
-### MultiNAV (vẽ minh hoạ)
-
-![MultiNAV](images/multinav.svg)
-
-> 📷 **[Chỗ để ảnh thật: MultiNAV trên màn xe]**
+| 🎤 **Ra lệnh bằng giọng nói** | "Dẫn đường đến …", mở kênh TV, YouTube, hỏi trợ lý AI; địa điểm quen (nhà, cơ quan…) nhớ sẵn. |
+| 🤖 **Trợ lý AI trên micro** | Hỏi đáp nhiều lượt bằng Gemini / Claude / ChatGPT (dùng key của bạn, miễn phí), xe đọc câu trả lời. |
+| 💬 **Bong bóng cảnh báo, tốc độ** | Bong bóng Vietmap Live hoặc Waze Mod hiện ngay trên màn xe (Rõ / Mờ / Dời). |
+| 🌙 **Tắt màn xe thông minh** | Nhấn đúp nút Trước: màn đen với đồng hồ, ngày âm lịch, la bàn, cao độ và bong bóng. |
+| 🔋 **Dòng pin, theme, cursor** | Dòng pin trên đỉnh màn xe, theme tối/sáng/theo đèn xe, chỉnh cursor. |
 
 ---
 
-## 2. Cái gì miễn phí, cái gì cần Licensed?
+## 2. Cụm Media – từng nút làm gì?
+
+Cụm Media hiện trên màn xe, chia 4 khu. Nghiêng núm để nhảy giữa các nút, nhấn để bấm.
+
+![Cụm Media](images/cum-media.png)
+
+- **Bong bóng GT** (nút 1–6): chỉnh bong bóng cảnh báo/tốc độ. Các nút Rõ, Mờ, Di chuyển sáng lên khi bong bóng đang hiện.
+- **Micro** (7–8): Micro để nói lệnh; MultiNAV để dẫn đường nhiều điểm.
+- **Điều khiển Media** (9–18): điều khiển nhạc/video đang phát và mở nhanh YouTube, TV, Web.
+- **Màn hình xe** (19–22): sáng hơn, tắt màn, tối hơn, menu nhỏ.
+
+---
+
+## 3. MultiNAV – dẫn đường nhiều điểm
+
+Bấm nút **MultiNAV** trong khu Micro. Có thể **gõ bằng bàn phím điện thoại** hoặc **nói**.
+
+![MultiNAV](images/multinav.png)
+
+**Nhập bằng bàn phím:** gõ tới đâu, gợi ý hiện tới đó. Chọn một gợi ý để chốt điểm.
+
+**Nhập bằng giọng nói:** bấm Micro rồi nói, ví dụ:
+- "Dẫn đường đến *[địa chỉ]*", có thể thêm "bằng bản đồ số 2".
+- Chỉ **một** kết quả: xe đọc lại địa chỉ, bạn nói "Đúng" hoặc "Sai".
+- **Nhiều** kết quả (ví dụ "nhà thuốc Long Châu"): xe đọc "Hãy chọn danh sách địa điểm bên dưới" và hiện danh sách như khi gõ phím. Nghiêng núm xuống để chọn địa điểm, nhấn để chốt. Xong mới tới bước chọn bản đồ.
+- Địa điểm quen (nhà, cơ quan…) nhớ sẵn trong *Địa điểm gọi nhanh*: nói tên là đi.
+- Nói "Không, địa điểm là …" hoặc "Không, bản đồ số 2" để sửa nhanh.
+
+Sau đó bấm **CHỈ ĐƯỜNG**. Có nhiều điểm: sang điểm kế khi bạn tới nơi (bán kính "đã tới" chỉnh được). **RESET** để làm lại.
+
+> Gợi ý địa chỉ dùng **API Vietmap** và **API Goong** (miễn phí, không cần thẻ). Dán key trong *Cài đặt > Tiện ích mở rộng > Dẫn đường và giọng nói > MultiNav*.
+
+---
+
+## 4. Tiện ích mở rộng (menu Cài đặt)
+
+Mở **Cài đặt > Tiện ích mở rộng**. Có 5 nhóm:
+
+### 4.1. Chung và giao diện
+- **Theme màn xe:** A (tối ấm), B (kem sáng), hoặc tự đổi theo đèn xe.
+- **Mở YouTube đầu tiên khi lên màn xe:** bật/tắt.
+- **Cursor:** tốc độ di chuyển, kích thước, màu (vàng viền đen hoặc trắng).
+
+### 4.2. Màn xe
+- **Cụm Media:** tỷ lệ 100–150%, kích thước mặc định.
+- **Dòng pin (đỉnh màn xe):** bật/tắt, độ rõ, kích thước.
+- **Màn tắt (đồng hồ, la bàn, bong bóng):** *Nguồn định vị* (Hệ thống GPS hoặc Fused) cho la bàn và cao độ; *cỡ bong bóng khi tắt màn*.
+
+### 4.3. Bong bóng cảnh báo, tốc độ
+- **Chọn bong bóng:** Vietmap Live hoặc Waze Mod; bật/tắt (Enabled).
+- **Vị trí** (8 vị trí), **tự di chuyển** quanh màn (30 giây – 3 phút), **kích thước**, **độ rõ**.
+- Waze Mod: cấp quyền một lần; tự tắt Waze khi RAM thấp.
+- Vietmap Live: nhận biết bong bóng đã chạy (nhiều phương án).
+
+### 4.4. Dẫn đường và giọng nói
+- **MultiNav:** Vietmap API key, Goong API key, ứng dụng bản đồ mặc định, thời gian chờ Vietmap Live khởi động, bán kính "đã tới".
+- **Âm thanh, giọng đọc:** luồng âm thanh, trộn với nhạc, âm lượng, tốc độ đọc, nút kiểm tra.
+- **Địa điểm gọi nhanh:** đặt tên gọi cho địa chỉ ("công ty vợ tôi"), rồi nói "dẫn đường đến công ty vợ tôi".
+- **Tạm dừng video khi app khác dùng micro**, và thời gian giữ dừng thêm sau Assistant.
+
+### 4.5. Trợ lý AI (micro)
+- Bật **Gemini**, **Claude** hoặc **ChatGPT** và dán API key của bạn (key chỉ lưu trong app, mã hoá khi xuất cấu hình).
+- **Thứ tự ưu tiên** khi bật nhiều AI: lỗi hoặc hết quota thì hỏi AI kế tiếp.
+- **Cho AI tra cứu Google** (chỉ Gemini): thời tiết, tin tức. **Bắt đầu cuộc trò chuyện mới** để xoá trí nhớ.
+- Lệnh của Fermata (dẫn đường, TV, YouTube) luôn chạy **trước** AI.
+
+---
+
+## 5. Tắt màn xe: đồng hồ, la bàn, cao độ
+
+**Nhấn đúp nút Trước** (hoặc nút tắt màn trong Cụm Media) để tắt màn xe. Màn đen hiện:
+- đồng hồ lớn, thứ ngày tháng và **ngày âm lịch** (kèm can chi năm);
+- **la bàn** (hướng bắc, xoay theo hướng xe khi xe chạy) và **cao độ** (GPS);
+- có bong bóng: đồng hồ ở 1/3 trên, bong bóng ở 2/3 dưới. Không có bong bóng: đồng hồ phóng to cả màn.
+
+Nghiêng hoặc nhấn núm để bật sáng lại màn xe.
+
+---
+
+## 6. Cái gì miễn phí, cái gì cần Licensed?
 
 | | Miễn phí | Cần Licensed |
 |---|:--:|:--:|
@@ -41,9 +111,8 @@
 | Xuất / nhập cài đặt | ✅ | |
 | Điều khiển bằng núm (nghiêng/nhấn) | | ⭐ |
 | Cụm Media trên màn xe | | ⭐ |
-| MultiNAV + giọng nói + địa điểm quen | | ⭐ |
-| Bong bóng bản đồ | | ⭐ |
-| Các tuỳ chỉnh Mod khác | | ⭐ |
+| MultiNAV + giọng nói + địa điểm quen + trợ lý AI | | ⭐ |
+| Bong bóng, tắt màn xe, các tuỳ chỉnh Mod khác | | ⭐ |
 
 **Quy tắc Licensed:**
 - 🆓 **Dùng thử 7 ngày** đầy đủ tính năng, tính từ lần cài đầu tiên trên máy.
@@ -64,87 +133,78 @@
 
 ---
 
-## 3. Cần những ứng dụng nào?
+## 7. Cần những ứng dụng nào?
 
 | Ứng dụng | Bắt buộc? | Dùng để |
 |---|:--:|---|
 | **Android Auto** | ✅ Bắt buộc | Kết nối điện thoại lên màn xe |
-| **Vietmap Live** (`vn.vietmap.live`) | Tuỳ chọn | Bản đồ dẫn đường (số 1 trong MultiNAV) |
+| **Vietmap Live** (`vn.vietmap.live`) | Tuỳ chọn | Bản đồ dẫn đường (số 1 trong MultiNAV), bong bóng |
 | **Google Maps** | Tuỳ chọn | Bản đồ (số 2) |
 | **microG Maps** | Tuỳ chọn | Bản đồ (số 3) |
-| **Waze** | Tuỳ chọn | Bản đồ (số 4) |
+| **Waze** / **Waze Mod** | Tuỳ chọn | Bản đồ (số 4), bong bóng Waze |
 | **BlackScreen** | Tuỳ chọn | Giả tắt màn hình điện thoại mà vẫn chạy |
-| **Magisk + LSPosed/Vector** | Tuỳ chọn (cần root) | Bong bóng Vietmap Live, đọc key đã lưu |
+| **Magisk + LSPosed/Vector** | Tuỳ chọn (cần root) | Bong bóng Vietmap Live, bật/tắt màn điện thoại |
 | Khoá API Vietmap / Goong (miễn phí) | Tuỳ chọn | Gợi ý địa chỉ khi gõ/nói trong MultiNAV |
+| Khoá API Gemini / Claude / ChatGPT | Tuỳ chọn | Trợ lý AI trên micro |
 
 > Chỉ cần **Android Auto + Fermata Mod** là đã dùng được phần lớn tính năng.
 
 ---
 
-## 4. Quyền cần cấp
+## 8. Quyền cần cấp
 
 App sẽ hỏi lần đầu mở. Nên cấp đủ để chạy ổn định.
 
 | Quyền | Để làm gì | Bắt buộc? |
 |---|---|:--:|
 | **Truy cập mọi tệp** | Lưu thông tin dùng thử/key, còn nguyên sau khi cài lại app | ✅ Bắt buộc |
-| **Micro** | Nói tên kênh/video, ra lệnh giọng nói, MultiNAV | Nên có |
+| **Micro** | Ra lệnh giọng nói, MultiNAV, trợ lý AI | Nên có |
+| **Vị trí** | Gợi ý địa chỉ gần bạn, la bàn và cao độ khi tắt màn | Nên có |
 | **Thông báo** | Phát nền ổn định, không bị hệ thống tắt | Nên có |
 | **Âm thanh và video** | Đọc nhạc, video, danh sách phát | Nên có |
-| **Hiển thị trên ứng dụng khác** | Bong bóng bản đồ | Tuỳ chọn |
+| **Hiển thị trên ứng dụng khác** | Bong bóng | Tuỳ chọn |
 | **Camera** | Chỉ để quét QR kích hoạt | Tuỳ chọn |
-| **Root (Magisk)** | Đọc key đã lưu, bật bong bóng Vietmap Live | Tuỳ chọn |
+| **Root (Magisk)** | Bong bóng Vietmap Live, bật/tắt màn điện thoại | Tuỳ chọn |
 
-> 🔒 App **không** thu thập hay gửi dữ liệu cá nhân về tác giả.
+> 🔒 App **không** thu thập hay gửi dữ liệu cá nhân về tác giả. Khoá API bạn nhập chỉ lưu trong app.
 
 ---
 
-## 5. Cài đặt nhanh (4 bước)
+## 9. Cài đặt nhanh (4 bước)
 
 1. Cài **Android Auto** (nếu chưa có) và kết nối với xe.
 2. Cài file **.apk** của Fermata Auto Mod (tải ở trang Release).
 3. Mở app, **cấp quyền** theo hướng dẫn trong màn giới thiệu.
 4. Kết nối xe → Fermata hiện trong Android Auto. Dùng thử 7 ngày hoặc nhập key.
 
-> 📷 **[Chỗ để ảnh thật: màn hình giới thiệu quyền lần đầu]**
+Cài đặt của bạn (cỡ bong bóng, độ rõ, theme…) **được nhớ** cho lần sau. Muốn chắc, dùng *Xuất cài đặt* trước khi xoá dữ liệu app (file xuất không kèm key Licensed).
 
 ---
 
-## 6. Cách dùng
+## 10. Núm xoay
 
-### Núm xoay
 - **Nghiêng ngắn** = nhảy sang nút kế · **giữ nghiêng** = di chuyển tự do · **nhấn** = bấm.
 - Trong Cụm Media, nghiêng trái/phải ở mép hàng sẽ **quay vòng** sang đầu hàng kia.
-
-### Cụm Media
-Bốn khu: **Bong bóng GT** · **Micro (Mic, Nav)** · **Điều khiển Media** · **Màn hình xe**. Chỉnh trong *Cài đặt*.
-
-### MIC / MultiNAV bằng giọng nói
-Bấm **Mic** rồi nói, ví dụ:
-- "Dẫn đường đến *[địa chỉ]*"
-- "Thêm điểm đến *[địa chỉ]*"
-- "Không" → nói lại để sửa
-- Chọn bản đồ: "Google Maps", "Waze", "Vietmap"…
-- Địa điểm quen (nhà, cơ quan…) nhớ sẵn, nói tên là đi.
-
-Sau đó bấm **CHỈ ĐƯỜNG**. **RESET** để làm lại.
+- **Nhấn đúp nút Trước** = tắt màn xe.
 
 ---
 
-## 7. Gặp sự cố?
+## 11. Gặp sự cố?
 
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Nút Mod không hoạt động | Kiểm tra Licensed còn hạn / còn 7 ngày dùng thử |
 | Mất dùng thử sau khi cài lại | Cấp lại quyền **Truy cập mọi tệp** và **Sửa cài đặt hệ thống** |
-| Bong bóng không hiện | Cần root + LSPosed/Vector và Vietmap Live đã bật |
+| Bong bóng không hiện | Cần root + LSPosed/Vector và Vietmap Live đã bật (hoặc Waze Mod) |
 | Mic không nghe | Cấp quyền **Micro** |
+| Xe không đọc câu xác nhận | *Dẫn đường và giọng nói > Âm thanh, giọng đọc*: đổi luồng âm thanh rồi bấm kiểm tra |
+| Gợi ý địa chỉ xa, không gần bạn | Chờ điện thoại có vị trí (GPS/mạng), nên chọn địa điểm trong danh sách |
 | Nhạc bị dừng bất thường | Cấp quyền **Thông báo**, tắt tối ưu pin cho app |
 | Android Auto không thấy Fermata | Bật *Chế độ nhà phát triển* của Android Auto, cho phép nguồn không xác định |
 
 ---
 
-## 8. Ghi công & giấy phép
+## 12. Ghi công & giấy phép
 
 - Fermata Media Player: **Andrey Pavlenko**, giấy phép **GPLv3**.
 - Bản Mod: **TACOMPUTER-ClaudeAI**.
