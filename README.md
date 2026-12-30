@@ -53,6 +53,7 @@ Bấm nút **MultiNAV** trong khu Micro. Có thể **gõ bằng bàn phím đi�
 Sau đó bấm **CHỈ ĐƯỜNG**. Có nhiều điểm: sang điểm kế khi bạn tới nơi (bán kính "đã tới" chỉnh được). **RESET** để làm lại.
 
 > Gợi ý địa chỉ dùng **API Vietmap** và **API Goong** (miễn phí, không cần thẻ). Dán key trong *Cài đặt > Tiện ích mở rộng > Dẫn đường và giọng nói > MultiNav*.
+> Tick **Ưu tiên Goong** (cùng chỗ) để tìm địa chỉ bằng Goong trước, Vietmap dự phòng. Bỏ tick (mặc định): Vietmap trước, Goong dự phòng.
 
 ---
 
@@ -61,8 +62,9 @@ Sau đó bấm **CHỈ ĐƯỜNG**. Có nhiều điểm: sang điểm kế khi b
 Mở **Cài đặt > Tiện ích mở rộng**. Có 5 nhóm:
 
 ### 4.1. Chung và giao diện
-- **Theme màn xe:** A (tối ấm), B (kem sáng), hoặc tự đổi theo đèn xe.
+- **Theme màn xe:** A (tối ấm), B (kem sáng), theo ngày/đêm hoặc theo đèn xe. Màu phong cách Claude (nền kem hoặc nâu ấm, thẻ bo tròn, màu nhấn đất nung) áp dụng cho toàn bộ giao diện Fermata trên màn xe: thanh công cụ, danh sách, menu cài đặt, popup. Đổi theme xong kết nối lại Android Auto để thấy màu mới. Trang web (YouTube, trình duyệt) giữ nguyên.
 - **Mở YouTube đầu tiên khi lên màn xe:** bật/tắt.
+- **Tìm kiếm YouTube bằng giọng nói:** tap thanh tìm kiếm, xe nghe; điện thoại hiện trang **Voice/Key** như MultiNAV (mic sáng khi xe đang nghe, bấm biểu tượng bàn phím để gõ). Thanh địa chỉ của trình duyệt vẫn dùng bàn phím Android Auto.
 - **Cursor:** tốc độ di chuyển, kích thước, màu (vàng viền đen hoặc trắng).
 
 ### 4.2. Màn xe
