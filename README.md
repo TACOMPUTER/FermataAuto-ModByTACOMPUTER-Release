@@ -183,11 +183,34 @@ Cài đặt của bạn (cỡ bong bóng, độ rõ, theme…) **được nhớ*
 
 ---
 
-## 10. Núm xoay
+## 10. Núm xoay và phím vô lăng
 
-- **Nghiêng ngắn** = nhảy sang nút kế · **giữ nghiêng** = di chuyển tự do · **nhấn** = bấm.
+### Núm xoay
+- **Nghiêng ngắn** = nhảy sang nút kế · **giữ nghiêng** = di chuyển tự do (con trỏ vàng viền đen) · **nhấn** = bấm.
 - Trong Cụm Media, nghiêng trái/phải ở mép hàng sẽ **quay vòng** sang đầu hàng kia.
-- **Nhấn đúp nút Trước** = tắt màn xe.
+- Mỗi lần nhảy sang nút khác có tiếng "ding" nhẹ (bật/tắt và chỉnh âm lượng trong *Tiện ích mở rộng*).
+
+**Ví dụ dùng núm**
+1. **Mở YouTube:** nghiêng tới nút YouTube trong Cụm Media, nhấn. Nghiêng tới thanh tìm kiếm, nhấn, xe nghe: bạn nói tên video, chữ hiện vào ô và tìm luôn. Muốn gõ thì bấm biểu tượng bàn phím trên trang Voice/Key của điện thoại.
+2. **Dẫn đường bằng giọng nói:** nghiêng tới **Micro**, nhấn, nói "Dẫn đường đến nhà thuốc Long Châu". Danh sách địa điểm hiện ra: nghiêng **xuống** tới địa điểm cần đi, nhấn để chọn, rồi nhấn tiếp bản đồ muốn dùng.
+3. **Chỉnh bong bóng cảnh báo:** nghiêng tới nút **Rõ** hoặc **Mờ**, nhấn nhiều lần cho tới khi vừa mắt; kết quả được nhớ cho lần sau.
+4. **Dẫn đường nhiều điểm:** nghiêng tới **MultiNAV**, nhấn. Nghiêng tới ô điểm đích, nhấn để nhập; nghiêng xuống danh sách gợi ý, nhấn để chọn; nghiêng tới **CHỈ ĐƯỜNG**, nhấn.
+5. **Bật sáng lại màn xe** khi đang tắt màn: nghiêng hoặc nhấn núm bất kỳ.
+6. **Huỷ khi đang nghe:** nghiêng núm để huỷ lệnh giọng nói đang chờ.
+
+### Phím vô lăng
+| Phím | Làm gì |
+|---|---|
+| **Nhấn đúp nút Trước (Previous)** | Tắt màn xe (hiện đồng hồ, la bàn, cao độ). Nhấn đúp lần nữa để bật sáng lại. |
+| **Giữ nút Sau (Next)** | Bong bóng cảnh báo **rõ hơn**, thêm 10% mỗi 0,5 giây khi còn giữ. |
+| **Giữ nút Trước (Previous)** | Bong bóng cảnh báo **mờ hơn**, bớt 10% mỗi 0,5 giây khi còn giữ. |
+
+**Ví dụ dùng phím vô lăng**
+1. **Đang chạy, muốn màn xe tối:** nhấn đúp **Trước** — màn chuyển sang đồng hồ. Muốn xem lại bản đồ, nhấn đúp **Trước** lần nữa.
+2. **Bong bóng che bản đồ:** giữ **Trước** vài giây cho mờ đi. Cần nhìn rõ cảnh báo tốc độ thì giữ **Sau** cho rõ lại. Không phải rời tay khỏi vô lăng, cũng không cần chạm màn hình.
+3. **Đổi thao tác của phím:** trong phần cài đặt phím của Fermata có thể gán hành động "VML bubble: clearer / fainter" cho phím khác.
+
+> Phím vô lăng và núm đều là lệnh gửi từ đầu máy xe qua Android Auto. Nếu xe của bạn gửi phím khác, kiểm tra trong cài đặt phím của Fermata.
 
 ---
 
