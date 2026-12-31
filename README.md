@@ -61,16 +61,34 @@ Sau đó bấm **CHỈ ĐƯỜNG**. Có nhiều điểm: sang điểm kế khi b
 
 Mở **Cài đặt > Tiện ích mở rộng**. Có 5 nhóm:
 
+<p align="center"><img src="images/fa-giaodien.png" width="640" alt="Màn xe: YouTube với Cụm Media"></p>
+<p align="center"><sub>Trên màn xe: nút <b>≡</b> (khu Màn hình xe, nút cuối) mở menu nhỏ.</sub></p>
+<p align="center"><img src="images/fa-menu.png" width="300" alt="Menu nhỏ"></p>
+<p align="center"><sub>Menu nhỏ: Cài đặt · Tiện ích mở rộng · Restart · Thoát Menu · Quản lý Licensed · About.</sub></p>
+<p align="center"><img src="images/tienich-menu.png" width="640" alt="5 nhóm của Tiện ích mở rộng"></p>
+
+
 ### 4.1. Chung và giao diện
 - **Theme màn xe:** A (tối ấm), B (kem sáng), theo ngày/đêm hoặc theo đèn xe. Màu phong cách Claude (nền kem hoặc nâu ấm, thẻ bo tròn, màu nhấn đất nung) áp dụng cho toàn bộ giao diện Fermata trên màn xe: thanh công cụ, danh sách, menu cài đặt, popup. Đổi theme xong kết nối lại Android Auto để thấy màu mới. Trang web (YouTube, trình duyệt) giữ nguyên.
 - **Mở YouTube đầu tiên khi lên màn xe:** bật/tắt.
 - **Tìm kiếm YouTube bằng giọng nói:** tap thanh tìm kiếm, xe nghe; điện thoại hiện trang **Voice/Key** như MultiNAV (mic sáng khi xe đang nghe, bấm biểu tượng bàn phím để gõ). Thanh địa chỉ của trình duyệt vẫn dùng bàn phím Android Auto.
 - **Cursor:** tốc độ di chuyển, kích thước, màu (vàng viền đen hoặc trắng).
 
+<p align="center"><img src="images/fa-theme.png" width="640" alt="Theme màn xe"></p>
+<p align="center"><sub>Theme màn xe: A (tối ấm), B (kem sáng), theo ngày/đêm hoặc theo đèn xe.</sub></p>
+<p align="center"><img src="images/fa-cursor.png" width="640" alt="Cursor"></p>
+<p align="center"><sub>Cursor: tốc độ, kích thước, màu.</sub></p>
+
 ### 4.2. Màn xe
 - **Cụm Media:** tỷ lệ 100–150%, kích thước mặc định.
 - **Dòng pin (đỉnh màn xe):** bật/tắt, độ rõ, kích thước.
 - **Màn tắt (đồng hồ, la bàn, bong bóng):** *Nguồn định vị* (Hệ thống GPS hoặc Fused) cho la bàn và cao độ; *cỡ bong bóng khi tắt màn*.
+
+<p align="center"><img src="images/fa-manxe.png" width="640" alt="Màn xe"></p>
+<p align="center"><img src="images/fa-pin.png" width="640" alt="Dòng pin"></p>
+<p align="center"><sub>Dòng pin đỉnh màn xe: bật/tắt, độ rõ, kích thước.</sub></p>
+<p align="center"><img src="images/fa-mantat-cai.png" width="640" alt="Màn tắt: nguồn định vị"></p>
+<p align="center"><sub>Màn tắt: chọn nguồn định vị (Hệ thống GPS hoặc Fused) và cỡ khi tắt màn.</sub></p>
 
 ### 4.3. Bong bóng cảnh báo, tốc độ
 - **Chọn bong bóng:** Vietmap Live hoặc Waze Mod; bật/tắt (Enabled).
@@ -78,17 +96,31 @@ Mở **Cài đặt > Tiện ích mở rộng**. Có 5 nhóm:
 - Waze Mod: cấp quyền một lần; tự tắt Waze khi RAM thấp.
 - Vietmap Live: nhận biết bong bóng đã chạy (nhiều phương án).
 
+<p align="center"><img src="images/fa-bubble-cai.png" width="640" alt="Cài đặt bong bóng"></p>
+<p align="center"><sub>Cài đặt bong bóng: chọn Vietmap Live / Waze Mod, vị trí, tự di chuyển, kích thước, độ rõ.</sub></p>
+<p align="center"><img src="images/bubble-vml.png" width="640" alt="Bong bóng Vietmap Live trên màn xe"></p>
+<p align="center"><sub>Bong bóng Vietmap Live đè lên video, cạnh dòng pin ở đỉnh màn.</sub></p>
+<p align="center"><img src="images/bubble-waze.png" width="640" alt="Bong bóng Waze Mod trên màn xe"></p>
+<p align="center"><sub>Bong bóng Waze Mod: tốc độ giới hạn và tốc độ xe.</sub></p>
+
 ### 4.4. Dẫn đường và giọng nói
 - **MultiNav:** Vietmap API key, Goong API key, ứng dụng bản đồ mặc định, thời gian chờ Vietmap Live khởi động, bán kính "đã tới".
 - **Âm thanh, giọng đọc:** luồng âm thanh, trộn với nhạc, âm lượng, tốc độ đọc, nút kiểm tra.
 - **Địa điểm gọi nhanh:** đặt tên gọi cho địa chỉ ("công ty vợ tôi"), rồi nói "dẫn đường đến công ty vợ tôi".
 - **Tạm dừng video khi app khác dùng micro**, và thời gian giữ dừng thêm sau Assistant.
 
+<p align="center"><img src="images/fa-dannduong.png" width="640" alt="Dẫn đường và giọng nói"></p>
+<p align="center"><img src="images/fa-multinav-key.png" width="640" alt="MultiNav: API key"></p>
+<p align="center"><sub>MultiNav: dán API key Vietmap, Goong, tick <i>Ưu tiên Goong</i> nếu muốn tìm bằng Goong trước. (Key trong ảnh đã che.)</sub></p>
+
 ### 4.5. Trợ lý AI (micro)
 - Bật **Gemini**, **Claude** hoặc **ChatGPT** và dán API key của bạn (key chỉ lưu trong app, mã hoá khi xuất cấu hình).
 - **Thứ tự ưu tiên** khi bật nhiều AI: lỗi hoặc hết quota thì hỏi AI kế tiếp.
 - **Cho AI tra cứu Google** (chỉ Gemini): thời tiết, tin tức. **Bắt đầu cuộc trò chuyện mới** để xoá trí nhớ.
 - Lệnh của Fermata (dẫn đường, TV, YouTube) luôn chạy **trước** AI.
+
+<p align="center"><img src="images/fa-ai.png" width="640" alt="Trợ lý AI"></p>
+<p align="center"><sub>Trợ lý AI (micro): bật từng AI, dán key, chọn thứ tự ưu tiên.</sub></p>
 
 ---
 
@@ -98,6 +130,11 @@ Mở **Cài đặt > Tiện ích mở rộng**. Có 5 nhóm:
 - đồng hồ lớn, thứ ngày tháng và **ngày âm lịch** (kèm can chi năm);
 - **la bàn** (hướng bắc, xoay theo hướng xe khi xe chạy) và **cao độ** (GPS);
 - có bong bóng: đồng hồ ở 1/3 trên, bong bóng ở 2/3 dưới. Không có bong bóng: đồng hồ phóng to cả màn.
+
+<p align="center"><img src="images/tatman-bubble.png" width="560" alt="Tắt màn xe có bong bóng"></p>
+<p align="center"><sub>Tắt màn xe, có bong bóng: đồng hồ ở trên, bong bóng ở 2/3 dưới.</sub></p>
+<p align="center"><img src="images/tatman.png" width="560" alt="Tắt màn xe không bong bóng"></p>
+<p align="center"><sub>Tắt màn xe, không bong bóng: đồng hồ, la bàn, cao độ phóng to cả màn.</sub></p>
 
 Nghiêng hoặc nhấn núm để bật sáng lại màn xe.
 
@@ -132,6 +169,11 @@ Nghiêng hoặc nhấn núm để bật sáng lại màn xe.
 2. Bấm **Sao chép** key thiết bị, gửi cho tác giả.
 3. Nhận key, **dán vào ô** rồi bấm **Kích hoạt** (hoặc **Quét QR mã kích hoạt**).
 4. Chưa muốn mua? Bấm **Trải nghiệm không Kích Hoạt**.
+
+
+**Cài lại app khi key còn hạn:** app tự phát hiện key đã lưu và hỏi khôi phục, bấm **Khôi phục** là dùng tiếp.
+
+<p align="center"><img src="images/licensed-check.png" width="300" alt="Phát hiện key còn hiệu lực"></p>
 
 ---
 
@@ -168,6 +210,11 @@ App sẽ hỏi lần đầu mở. Nên cấp đủ để chạy ổn định.
 | **Camera** | Chỉ để quét QR kích hoạt | Tuỳ chọn |
 | **Root (Magisk)** | Bong bóng Vietmap Live, bật/tắt màn điện thoại | Tuỳ chọn |
 
+<p align="center"><img src="images/quyen-tatca.png" width="300" alt="Màn giới thiệu quyền"></p>
+<p align="center"><sub>Màn giới thiệu: bấm <b>CHẤP NHẬN</b>, app xin từng quyền một.</sub></p>
+<p align="center"><img src="images/quyen-hoi.png" width="640" alt="Hộp xin quyền"></p>
+<p align="center"><sub>Mỗi quyền hiện một hộp hỏi (ví dụ Thông báo, Ảnh và video): chọn <b>Cho phép</b>.</sub></p>
+
 > 🔒 App **không** thu thập hay gửi dữ liệu cá nhân về tác giả. Khoá API bạn nhập chỉ lưu trong app.
 
 ---
@@ -178,6 +225,20 @@ App sẽ hỏi lần đầu mở. Nên cấp đủ để chạy ổn định.
 2. Cài file **.apk** của Fermata Auto Mod (tải ở trang Release).
 3. Mở app, **cấp quyền** theo hướng dẫn trong màn giới thiệu.
 4. Kết nối xe → Fermata hiện trong Android Auto. Dùng thử 7 ngày hoặc nhập key.
+
+**Ảnh minh hoạ cài đặt**
+
+- **Cài file .apk bằng KingInstaller** (nếu máy không cài được trực tiếp): chọn file .apk, bấm **Install as king**.
+
+<p align="center"><img src="images/kinginstaller.png" width="300" alt="KingInstaller"></p>
+
+- **Máy có root (tuỳ chọn):** trong **LSPosed/Vector**, bật mô-đun *Fermata Auto* và tick phạm vi: Fermata Auto, Android Auto, Maps, microG Maps, Vietmap Live, rồi bấm **Áp dụng**.
+
+<p align="center"><img src="images/vector.png" width="300" alt="LSPosed/Vector: phạm vi mô-đun"></p>
+
+- **Magisk > Superuser:** bật quyền root cho **Fermata Auto** (và Black Screen, AA-Logger nếu dùng).
+
+<p align="center"><img src="images/magisk.png" width="300" alt="Magisk Superuser"></p>
 
 Cài đặt của bạn (cỡ bong bóng, độ rõ, theme…) **được nhớ** cho lần sau. Muốn chắc, dùng *Xuất cài đặt* trước khi xoá dữ liệu app (file xuất không kèm key Licensed).
 
